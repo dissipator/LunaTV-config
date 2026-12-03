@@ -144,12 +144,12 @@ https://api.example.workers.dev/?config=1&encode=base58
   
 # API 健康报告（每日自动检测API状态）
 
-## API 状态（最近更新：2026-12-02 09:38 CST）
+## API 状态（最近更新：2026-12-03 08:03 CST）
 
 - 总 API 数量：90
 - 成功 API 数量：71
 - 失败 API 数量：19
-- 平均可用率：77.8%
+- 平均可用率：77.7%
 - 完美可用率（100%）：40 个
 - 高可用率（80%-99%）：30 个
 - 中等可用率（50%-79%）：0 个
@@ -227,12 +227,13 @@ https://api.example.workers.dev/?config=1&encode=base58
 | ✅ | TV-金鹰点播 | https://jinyingzy.com/api.php/provide/vod | 96 | 4 | 96.0% | 0 |
 | ✅ | 快车资源阿 | https://caiji.kuaichezy.org/api.php/provide | 96 | 4 | 96.0% | 0 |
 | ✅ | TV-樱花资源 | https://m3u8.apiyhzy.com/api.php/provide/vod | 95 | 5 | 95.0% | 0 |
-| ✅ | 黄色资源啊啊 | https://hsckzy888.com/api.php/provide/vod | 95 | 5 | 95.0% | 0 |
+| ❌ | 黄色资源啊啊 | https://hsckzy888.com/api.php/provide/vod | 94 | 6 | 94.0% | 1 |
 | ✅ | AV-souav资源 | https://api.souavzy.vip/api.php/provide/vod | 92 | 8 | 92.0% | 0 |
 | ✅ | TV-茅台资源 | https://caiji.maotaizy.cc/api.php/provide/vod | 84 | 16 | 84.0% | 0 |
-| ✅ | TV-魔爪资源 | https://mozhuazy.com/api.php/provide/vod | 45 | 55 | 45.0% | 0 |
-| 🚨 | 辣椒资源黄黄 | https://apilj.com/api.php/provide | 30 | 70 | 30.0% | 69 |
-| 🚨 | TV-豆瓣资源 | https://dbzy.tv/api.php/provide/vod | 15 | 85 | 15.0% | 85 |
+| ✅ | TV-魔爪资源 | https://mozhuazy.com/api.php/provide/vod | 46 | 54 | 46.0% | 0 |
+| 🚨 | 辣椒资源黄黄 | https://apilj.com/api.php/provide | 29 | 71 | 29.0% | 70 |
+| 🚨 | TV-豆瓣资源 | https://dbzy.tv/api.php/provide/vod | 14 | 86 | 14.0% | 86 |
+| ✅ | 华为吧资源 | https://huawei8.live/api.php/provide/vod | 1 | 99 | 1.0% | 0 |
 | 🚨 | AV-AIvin | http://lbapiby.com/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
 | 🚨 | AV-百万资源 | https://api.bwzyz.com/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
 | 🚨 | AV-色南国 | https://api.sexnguon.com/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
@@ -242,7 +243,6 @@ https://api.example.workers.dev/?config=1&encode=base58
 | 🚨 | TV-百度云资源 | https://api.apibdzy.com/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
 | 🚨 | TV-飘零资源 | https://p2100.net/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
 | 🚨 | 七七影视 | https://www.qiqidys.com/api.php/provide/vod/ | 0 | 100 | 0.0% | 100 |
-| 🚨 | 华为吧资源 | https://huawei8.live/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
 | 🚨 | 快播资源网站 | https://gayapi.com/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
 | 🚨 | 淘片资源 | https://taopianapi.com/cjapi/sda/vod | 0 | 100 | 0.0% | 100 |
 | 🚨 | 爱短剧.cc | https://www.aiduanju.cc/ | 0 | 100 | 0.0% | 100 |
