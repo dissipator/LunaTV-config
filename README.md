@@ -144,11 +144,11 @@ https://api.example.workers.dev/?config=1&encode=base58
   
 # API 健康报告（每日自动检测API状态）
 
-## API 状态（最近更新：2026-12-11 07:50 CST）
+## API 状态（最近更新：2026-12-11 22:12 CST）
 
 - 总 API 数量：90
-- 成功 API 数量：71
-- 失败 API 数量：19
+- 成功 API 数量：70
+- 失败 API 数量：20
 - 平均可用率：77.3%
 - 完美可用率（100%）：38 个
 - 高可用率（80%-99%）：32 个
@@ -227,13 +227,13 @@ https://api.example.workers.dev/?config=1&encode=base58
 | ✅ | AV-奶香香 | https://Naixxzy.com/api.php/provide/vod | 94 | 6 | 94.0% | 0 |
 | ✅ | 黄色资源啊啊 | https://hsckzy888.com/api.php/provide/vod | 88 | 12 | 88.0% | 0 |
 | ✅ | TV-茅台资源 | https://caiji.maotaizy.cc/api.php/provide/vod | 84 | 16 | 84.0% | 0 |
-| ✅ | AV-souav资源 | https://api.souavzy.vip/api.php/provide/vod | 83 | 17 | 83.0% | 0 |
-| 🚨 | TV-黑木耳 | https://json.heimuer.xyz/api.php/provide/vod | 83 | 17 | 83.0% | 17 |
-| 🚨 | TV-黑木耳点播 | https://json02.heimuer.xyz/api.php/provide/vod | 83 | 17 | 83.0% | 17 |
-| ✅ | TV-魔爪资源 | https://mozhuazy.com/api.php/provide/vod | 63 | 37 | 63.0% | 0 |
-| ✅ | 华为吧资源 | https://huawei8.live/api.php/provide/vod | 18 | 82 | 18.0% | 0 |
-| 🚨 | 辣椒资源黄黄 | https://apilj.com/api.php/provide | 13 | 87 | 13.0% | 87 |
-| ✅ | 细胞采集黄色 | https://www.xxibaozyw.com/api.php/provide/vod | 7 | 93 | 7.0% | 0 |
+| ❌ | AV-souav资源 | https://api.souavzy.vip/api.php/provide/vod | 82 | 18 | 82.0% | 1 |
+| 🚨 | TV-黑木耳 | https://json.heimuer.xyz/api.php/provide/vod | 82 | 18 | 82.0% | 18 |
+| 🚨 | TV-黑木耳点播 | https://json02.heimuer.xyz/api.php/provide/vod | 82 | 18 | 82.0% | 18 |
+| ✅ | TV-魔爪资源 | https://mozhuazy.com/api.php/provide/vod | 64 | 36 | 64.0% | 0 |
+| ✅ | 华为吧资源 | https://huawei8.live/api.php/provide/vod | 19 | 81 | 19.0% | 0 |
+| 🚨 | 辣椒资源黄黄 | https://apilj.com/api.php/provide | 12 | 88 | 12.0% | 88 |
+| ✅ | 细胞采集黄色 | https://www.xxibaozyw.com/api.php/provide/vod | 8 | 92 | 8.0% | 0 |
 | 🚨 | AV-AIvin | http://lbapiby.com/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
 | 🚨 | AV-百万资源 | https://api.bwzyz.com/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
 | 🚨 | AV-色南国 | https://api.sexnguon.com/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
