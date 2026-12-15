@@ -276,11 +276,6 @@
       "api": "https://www.pgxdy.com/api/json.php",
       "detail": "https://www.pgxdy.com"
     },
-    "非凡影视new": {
-      "api": "https://api.ffzyapi.com/api.php/provide/vod",
-      "name": "非凡影视new",
-      "detail": "http://ffzy5.tv"
-    },
     "极速资源": {
       "api": "https://jszyapi.com/api.php/provide/vod",
       "name": "极速资源",
