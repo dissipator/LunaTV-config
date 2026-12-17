@@ -144,7 +144,7 @@ https://api.example.workers.dev/?config=1&encode=base58
   
 # API 健康报告（每日自动检测API状态）
 
-## API 状态（最近更新：2026-12-17 02:44 CST）
+## API 状态（最近更新：2026-12-17 08:47 CST）
 
 - 总 API 数量：90
 - 成功 API 数量：68
@@ -225,15 +225,15 @@ https://api.example.workers.dev/?config=1&encode=base58
 | ✅ | 快车资源阿 | https://caiji.kuaichezy.org/api.php/provide | 96 | 4 | 96.0% | 0 |
 | ✅ | AV-奶香香 | https://Naixxzy.com/api.php/provide/vod | 95 | 5 | 95.0% | 0 |
 | ✅ | TV-樱花资源 | https://m3u8.apiyhzy.com/api.php/provide/vod | 95 | 5 | 95.0% | 0 |
-| ✅ | TV-茅台资源 | https://caiji.maotaizy.cc/api.php/provide/vod | 88 | 12 | 88.0% | 0 |
+| ✅ | TV-茅台资源 | https://caiji.maotaizy.cc/api.php/provide/vod | 89 | 11 | 89.0% | 0 |
 | ✅ | 黄色资源啊啊 | https://hsckzy888.com/api.php/provide/vod | 87 | 13 | 87.0% | 0 |
 | ✅ | AV-souav资源 | https://api.souavzy.vip/api.php/provide/vod | 82 | 18 | 82.0% | 0 |
-| 🚨 | TV-黑木耳 | https://json.heimuer.xyz/api.php/provide/vod | 74 | 26 | 74.0% | 26 |
-| 🚨 | TV-黑木耳点播 | https://json02.heimuer.xyz/api.php/provide/vod | 74 | 26 | 74.0% | 26 |
-| 🚨 | TV-魔爪资源 | https://mozhuazy.com/api.php/provide/vod | 68 | 32 | 68.0% | 4 |
-| 🚨 | 华为吧资源 | https://huawei8.live/api.php/provide/vod | 23 | 77 | 23.0% | 4 |
-| ❌ | 细胞采集黄色 | https://www.xxibaozyw.com/api.php/provide/vod | 15 | 85 | 15.0% | 1 |
-| 🚨 | 辣椒资源黄黄 | https://apilj.com/api.php/provide | 4 | 96 | 4.0% | 96 |
+| 🚨 | TV-黑木耳 | https://json.heimuer.xyz/api.php/provide/vod | 73 | 27 | 73.0% | 27 |
+| 🚨 | TV-黑木耳点播 | https://json02.heimuer.xyz/api.php/provide/vod | 73 | 27 | 73.0% | 27 |
+| 🚨 | TV-魔爪资源 | https://mozhuazy.com/api.php/provide/vod | 68 | 32 | 68.0% | 5 |
+| 🚨 | 华为吧资源 | https://huawei8.live/api.php/provide/vod | 23 | 77 | 23.0% | 5 |
+| ❌ | 细胞采集黄色 | https://www.xxibaozyw.com/api.php/provide/vod | 15 | 85 | 15.0% | 2 |
+| 🚨 | 辣椒资源黄黄 | https://apilj.com/api.php/provide | 3 | 97 | 3.0% | 97 |
 | 🚨 | AV-AIvin | http://lbapiby.com/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
 | 🚨 | AV-百万资源 | https://api.bwzyz.com/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
 | 🚨 | AV-色南国 | https://api.sexnguon.com/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
