@@ -46,10 +46,10 @@
       "api": "https://api.guangsuapi.com/api.php/provide/vod",
       "detail": "https://api.guangsuapi.com"
     },
-    "TV-卧龙点播": {
-      "name": "TV-卧龙点播",
-      "api": "https://collect.wolongzyw.com/api.php/provide/vod",
-      "detail": "https://collect.wolongzyw.com"
+    "TV-卧龙资源": {
+      "name": "TV-卧龙资源",
+      "api": "https://wolongzyw.com/api.php/provide/vod",
+      "detail": "https://wolongzyw.com"
     },
     "TV-天涯资源": {
       "name": "TV-天涯资源",
@@ -85,11 +85,6 @@
       "name": "TV-暴风资源",
       "api": "https://bfzyapi.com/api.php/provide/vod",
       "detail": ""
-    },
-    "TV-最大资源": {
-      "name": "TV-最大资源",
-      "api": "https://api.zuidapi.com/api.php/provide/vod",
-      "detail": "https://api.zuidapi.com"
     },
     "TV-樱花资源": {
       "name": "TV-樱花资源",
