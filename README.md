@@ -144,12 +144,12 @@ https://api.example.workers.dev/?config=1&encode=base58
   
 # API 健康报告（每日自动检测API状态）
 
-## API 状态（最近更新：2026-12-20 04:06 CST）
+## API 状态（最近更新：2026-12-20 07:46 CST）
 
 - 总 API 数量：90
 - 成功 API 数量：68
 - 失败 API 数量：22
-- 平均可用率：77.0%
+- 平均可用率：76.9%
 - 完美可用率（100%）：38 个
 - 高可用率（80%-99%）：30 个
 - 中等可用率（50%-79%）：3 个
@@ -228,11 +228,11 @@ https://api.example.workers.dev/?config=1&encode=base58
 | ✅ | 快车资源阿 | https://caiji.kuaichezy.org/api.php/provide | 93 | 7 | 93.0% | 0 |
 | ✅ | AV-souav资源 | https://api.souavzy.vip/api.php/provide/vod | 86 | 14 | 86.0% | 0 |
 | ✅ | 黄色资源啊啊 | https://hsckzy888.com/api.php/provide/vod | 86 | 14 | 86.0% | 0 |
-| 🚨 | TV-魔爪资源 | https://mozhuazy.com/api.php/provide/vod | 68 | 32 | 68.0% | 18 |
-| 🚨 | TV-黑木耳 | https://json.heimuer.xyz/api.php/provide/vod | 60 | 40 | 60.0% | 40 |
-| 🚨 | TV-黑木耳点播 | https://json02.heimuer.xyz/api.php/provide/vod | 60 | 40 | 60.0% | 40 |
-| 🚨 | 华为吧资源 | https://huawei8.live/api.php/provide/vod | 23 | 77 | 23.0% | 18 |
-| 🚨 | 细胞采集黄色 | https://www.xxibaozyw.com/api.php/provide/vod | 15 | 85 | 15.0% | 15 |
+| 🚨 | TV-魔爪资源 | https://mozhuazy.com/api.php/provide/vod | 68 | 32 | 68.0% | 19 |
+| 🚨 | TV-黑木耳 | https://json.heimuer.xyz/api.php/provide/vod | 59 | 41 | 59.0% | 41 |
+| 🚨 | TV-黑木耳点播 | https://json02.heimuer.xyz/api.php/provide/vod | 59 | 41 | 59.0% | 41 |
+| 🚨 | 华为吧资源 | https://huawei8.live/api.php/provide/vod | 23 | 77 | 23.0% | 19 |
+| 🚨 | 细胞采集黄色 | https://www.xxibaozyw.com/api.php/provide/vod | 15 | 85 | 15.0% | 16 |
 | 🚨 | AV-AIvin | http://lbapiby.com/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
 | 🚨 | AV-百万资源 | https://api.bwzyz.com/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
 | 🚨 | AV-色南国 | https://api.sexnguon.com/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
