@@ -144,14 +144,14 @@ https://api.example.workers.dev/?config=1&encode=base58
   
 # API 健康报告（每日自动检测API状态）
 
-## API 状态（最近更新：2026-12-27 08:26 CST）
+## API 状态（最近更新：2026-12-27 14:55 CST）
 
 - 总 API 数量：90
-- 成功 API 数量：72
-- 失败 API 数量：18
+- 成功 API 数量：71
+- 失败 API 数量：19
 - 平均可用率：76.9%
-- 完美可用率（100%）：45 个
-- 高可用率（80%-99%）：23 个
+- 完美可用率（100%）：44 个
+- 高可用率（80%-99%）：24 个
 - 中等可用率（50%-79%）：1 个
 - 低可用率（<50%）：21 个
 
@@ -170,7 +170,6 @@ https://api.example.workers.dev/?config=1&encode=base58
 | ✅ | AV-鲨鱼资源 | https://shayuapi.com/api.php/provide/vod | 99 | 0 | 100.0% | 0 |
 | ✅ | iqiyi资源 | https://www.iqiyizyapi.com/api.php/provide/vod | 99 | 0 | 100.0% | 0 |
 | ✅ | TV-1080资源 | https://api.1080zyku.com/inc/api_mac10.php | 99 | 0 | 100.0% | 0 |
-| ✅ | TV-360资源 | https://360zy.com/api.php/provide/vod | 99 | 0 | 100.0% | 0 |
 | ✅ | TV-CK资源 | https://ckzy.me/api.php/provide/vod | 99 | 0 | 100.0% | 0 |
 | ✅ | TV-ikun资源 | https://ikunzyapi.com/api.php/provide/vod | 99 | 0 | 100.0% | 0 |
 | ✅ | TV-U酷资源 | https://api.ukuapi88.com/api.php/provide/vod | 99 | 0 | 100.0% | 0 |
@@ -208,6 +207,7 @@ https://api.example.workers.dev/?config=1&encode=base58
 | ✅ | AV-乐播资源 | https://lbapi9.com/api.php/provide/vod | 98 | 1 | 99.0% | 0 |
 | ✅ | AV-玉兔资源 | https://apiyutu.com/api.php/provide/vod | 98 | 1 | 99.0% | 0 |
 | ✅ | AV-老色逼资源 | https://apilsbzy1.com/api.php/provide/vod | 98 | 1 | 99.0% | 0 |
+| ❌ | TV-360资源 | https://360zy.com/api.php/provide/vod | 98 | 1 | 99.0% | 1 |
 | ✅ | TV-樱花资源 | https://m3u8.apiyhzy.com/api.php/provide/vod | 98 | 1 | 99.0% | 0 |
 | ✅ | TV-豪华资源 | https://hhzyapi.com/api.php/provide/vod | 98 | 1 | 99.0% | 0 |
 | ✅ | 影视工厂 | https://cj.lziapi.com/api.php/provide/vod/ | 98 | 1 | 99.0% | 0 |
@@ -231,8 +231,8 @@ https://api.example.workers.dev/?config=1&encode=base58
 | ✅ | TV-魔爪资源 | https://mozhuazy.com/api.php/provide/vod | 69 | 30 | 69.7% | 0 |
 | ✅ | TV-黑木耳 | https://json.heimuer.xyz/api.php/provide/vod | 35 | 64 | 35.4% | 0 |
 | ✅ | TV-黑木耳点播 | https://json02.heimuer.xyz/api.php/provide/vod | 35 | 64 | 35.4% | 0 |
-| ✅ | 细胞采集黄色 | https://www.xxibaozyw.com/api.php/provide/vod | 30 | 69 | 30.3% | 0 |
-| 🚨 | 华为吧资源 | https://huawei8.live/api.php/provide/vod | 23 | 76 | 23.2% | 46 |
+| ✅ | 细胞采集黄色 | https://www.xxibaozyw.com/api.php/provide/vod | 31 | 68 | 31.3% | 0 |
+| 🚨 | 华为吧资源 | https://huawei8.live/api.php/provide/vod | 23 | 76 | 23.2% | 47 |
 | 🚨 | AV-AIvin | http://lbapiby.com/api.php/provide/vod | 0 | 99 | 0.0% | 99 |
 | 🚨 | AV-百万资源 | https://api.bwzyz.com/api.php/provide/vod | 0 | 99 | 0.0% | 99 |
 | 🚨 | AV-色南国 | https://api.sexnguon.com/api.php/provide/vod | 0 | 99 | 0.0% | 99 |
