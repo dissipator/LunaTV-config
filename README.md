@@ -144,11 +144,11 @@ https://api.example.workers.dev/?config=1&encode=base58
   
 # API 健康报告（每日自动检测API状态）
 
-## API 状态（最近更新：2026-12-28 03:29 CST）
+## API 状态（最近更新：2026-12-28 07:34 CST）
 
 - 总 API 数量：90
-- 成功 API 数量：71
-- 失败 API 数量：19
+- 成功 API 数量：72
+- 失败 API 数量：18
 - 平均可用率：76.9%
 - 完美可用率（100%）：43 个
 - 高可用率（80%-99%）：25 个
@@ -210,7 +210,7 @@ https://api.example.workers.dev/?config=1&encode=base58
 | ✅ | TV-360资源 | https://360zy.com/api.php/provide/vod | 98 | 1 | 99.0% | 0 |
 | ✅ | TV-樱花资源 | https://m3u8.apiyhzy.com/api.php/provide/vod | 98 | 1 | 99.0% | 0 |
 | ✅ | TV-豪华资源 | https://hhzyapi.com/api.php/provide/vod | 98 | 1 | 99.0% | 0 |
-| ❌ | 小鸡资源 | https://api.xiaojizy.live/provide/vod | 98 | 1 | 99.0% | 1 |
+| ✅ | 小鸡资源 | https://api.xiaojizy.live/provide/vod | 98 | 1 | 99.0% | 0 |
 | ✅ | 影视工厂 | https://cj.lziapi.com/api.php/provide/vod/ | 98 | 1 | 99.0% | 0 |
 | ✅ | 杏吧资源 | https://xingba111.com/api.php/provide/vod | 98 | 1 | 99.0% | 0 |
 | ✅ | 非凡影视new | https://api.ffzyapi.com/api.php/provide/vod | 98 | 1 | 99.0% | 0 |
@@ -227,12 +227,12 @@ https://api.example.workers.dev/?config=1&encode=base58
 | ✅ | TV-最大点播 | http://zuidazy.me/api.php/provide/vod | 95 | 4 | 96.0% | 0 |
 | ✅ | 快车资源阿 | https://caiji.kuaichezy.org/api.php/provide | 95 | 4 | 96.0% | 0 |
 | ✅ | AV-souav资源 | https://api.souavzy.vip/api.php/provide/vod | 88 | 11 | 88.9% | 0 |
-| ✅ | 黄色资源啊啊 | https://hsckzy888.com/api.php/provide/vod | 85 | 14 | 85.9% | 0 |
+| ✅ | 黄色资源啊啊 | https://hsckzy888.com/api.php/provide/vod | 86 | 13 | 86.9% | 0 |
 | ✅ | TV-魔爪资源 | https://mozhuazy.com/api.php/provide/vod | 69 | 30 | 69.7% | 0 |
 | ✅ | TV-黑木耳 | https://json.heimuer.xyz/api.php/provide/vod | 35 | 64 | 35.4% | 0 |
 | ✅ | TV-黑木耳点播 | https://json02.heimuer.xyz/api.php/provide/vod | 35 | 64 | 35.4% | 0 |
-| ✅ | 细胞采集黄色 | https://www.xxibaozyw.com/api.php/provide/vod | 33 | 66 | 33.3% | 0 |
-| 🚨 | 华为吧资源 | https://huawei8.live/api.php/provide/vod | 23 | 76 | 23.2% | 49 |
+| ✅ | 细胞采集黄色 | https://www.xxibaozyw.com/api.php/provide/vod | 34 | 65 | 34.3% | 0 |
+| 🚨 | 华为吧资源 | https://huawei8.live/api.php/provide/vod | 23 | 76 | 23.2% | 50 |
 | 🚨 | AV-AIvin | http://lbapiby.com/api.php/provide/vod | 0 | 99 | 0.0% | 99 |
 | 🚨 | AV-百万资源 | https://api.bwzyz.com/api.php/provide/vod | 0 | 99 | 0.0% | 99 |
 | 🚨 | AV-色南国 | https://api.sexnguon.com/api.php/provide/vod | 0 | 99 | 0.0% | 99 |
