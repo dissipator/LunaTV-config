@@ -144,16 +144,16 @@ https://api.example.workers.dev/?config=1&encode=base58
   
 # API 健康报告（每日自动检测API状态）
 
-## API 状态（最近更新：2027-01-01 20:19 CST）
+## API 状态（最近更新：2027-01-02 04:43 CST）
 
 - 总 API 数量：90
-- 成功 API 数量：72
-- 失败 API 数量：18
+- 成功 API 数量：71
+- 失败 API 数量：19
 - 平均可用率：77.3%
 - 完美可用率（100%）：48 个
 - 高可用率（80%-99%）：20 个
-- 中等可用率（50%-79%）：1 个
-- 低可用率（<50%）：21 个
+- 中等可用率（50%-79%）：2 个
+- 低可用率（<50%）：20 个
 
 <div style="font-size: 11px;">
 
@@ -223,16 +223,16 @@ https://api.example.workers.dev/?config=1&encode=base58
 | ✅ | AV-黄AV资源 | https://www.pgxdy.com/api/json.php | 97 | 2 | 98.0% | 0 |
 | ✅ | TV-最大资源 | https://api.zuidapi.com/api.php/provide/vod | 97 | 2 | 98.0% | 0 |
 | ✅ | TV-卧龙资源 | https://wolongzyw.com/api.php/provide/vod | 97 | 2 | 98.0% | 0 |
-| ✅ | TV-最大点播 | http://zuidazy.me/api.php/provide/vod | 96 | 3 | 97.0% | 0 |
 | ✅ | TV-卧龙点播 | https://collect.wolongzyw.com/api.php/provide/vod | 96 | 3 | 97.0% | 0 |
 | ✅ | 快车资源阿 | https://caiji.kuaichezy.org/api.php/provide | 96 | 3 | 97.0% | 0 |
+| ❌ | TV-最大点播 | http://zuidazy.me/api.php/provide/vod | 95 | 4 | 96.0% | 1 |
 | ✅ | 黄色资源啊啊 | https://hsckzy888.com/api.php/provide/vod | 89 | 10 | 89.9% | 0 |
 | ✅ | AV-souav资源 | https://api.souavzy.vip/api.php/provide/vod | 88 | 11 | 88.9% | 0 |
 | ✅ | TV-魔爪资源 | https://mozhuazy.com/api.php/provide/vod | 69 | 30 | 69.7% | 0 |
-| ✅ | 细胞采集黄色 | https://www.xxibaozyw.com/api.php/provide/vod | 49 | 50 | 49.5% | 0 |
+| ✅ | 细胞采集黄色 | https://www.xxibaozyw.com/api.php/provide/vod | 50 | 49 | 50.5% | 0 |
 | ✅ | TV-黑木耳 | https://json.heimuer.xyz/api.php/provide/vod | 35 | 64 | 35.4% | 0 |
 | ✅ | TV-黑木耳点播 | https://json02.heimuer.xyz/api.php/provide/vod | 35 | 64 | 35.4% | 0 |
-| 🚨 | 华为吧资源 | https://huawei8.live/api.php/provide/vod | 23 | 76 | 23.2% | 65 |
+| 🚨 | 华为吧资源 | https://huawei8.live/api.php/provide/vod | 23 | 76 | 23.2% | 66 |
 | 🚨 | AV-AIvin | http://lbapiby.com/api.php/provide/vod | 0 | 99 | 0.0% | 99 |
 | 🚨 | AV-百万资源 | https://api.bwzyz.com/api.php/provide/vod | 0 | 99 | 0.0% | 99 |
 | 🚨 | AV-色南国 | https://api.sexnguon.com/api.php/provide/vod | 0 | 99 | 0.0% | 99 |
