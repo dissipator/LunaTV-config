@@ -91,6 +91,11 @@
       "api": "https://bfzyapi.com/api.php/provide/vod",
       "detail": ""
     },
+    "TV-最大点播": {
+      "name": "TV-最大点播",
+      "api": "http://zuidazy.me/api.php/provide/vod",
+      "detail": "http://zuidazy.me"
+    },
     "TV-最大资源": {
       "name": "TV-最大资源",
       "api": "https://api.zuidapi.com/api.php/provide/vod",
@@ -205,11 +210,6 @@
       "name": "AV-JKUN资源",
       "api": "https://jkunzyapi.com/api.php/provide/vod",
       "detail": "https://jkunzyapi.com"
-    },
-    "AV-souav资源": {
-      "name": "AV-souav资源",
-      "api": "https://api.souavzy.vip/api.php/provide/vod",
-      "detail": "https://api.souavzy.vip"
     },
     "AV-乐播资源": {
       "name": "AV-乐播资源",
